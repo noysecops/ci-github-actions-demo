@@ -26,5 +26,5 @@ jobs:
 
       - name: run unitest
         run: |
-          cd app
+          cd .github/workflows/app
           python -m unittest
