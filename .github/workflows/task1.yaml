@@ -16,3 +16,15 @@ jobs:
       - name: print
         run: |
           echo “Hello”, CI with Github Actions!.”
+
+  check_code:
+    runs-on: ubuntu-latest
+    container: python:3.9
+    steps:
+      - name: checkout4
+	uses: actions/checkout@v4
+
+      - name: run unitest
+        run: |
+          cd app
+          python -m unittest
