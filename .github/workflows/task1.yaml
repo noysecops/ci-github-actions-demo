@@ -6,7 +6,7 @@ on:
       - main
 
 jobs:
-  basic actions:
+  basic_actions:
     runs-on: ubuntu-latest
     container: python:3.13
     steps:
