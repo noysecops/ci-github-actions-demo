@@ -1,4 +1,4 @@
-name: Show Repository
+name: Show Matrix
 
 on:
   push:
