@@ -1,0 +1,33 @@
+name: Show Repository
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  basic_actions:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python: [3.11, 3.12, 3.13]
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v3
+
+      - name: print
+        run: |
+          echo “Hello”, CI with Github Actions!.”
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+
+      - name: checkout4
+        uses: actions/checkout@v4
+
+      - name: run unitest
+        run: |
+          cd .github/workflows/app
+          python -m unittest
