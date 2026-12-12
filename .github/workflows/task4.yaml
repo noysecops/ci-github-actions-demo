@@ -24,9 +24,6 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
 
-      - name: checkout4
-        uses: actions/checkout@v4
-
       - name: run unitest
         run: |
           cd .github/workflows/app
