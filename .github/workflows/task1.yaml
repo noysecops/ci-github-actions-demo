@@ -17,12 +17,8 @@ jobs:
         run: |
           echo “Hello”, CI with Github Actions!.”
 
-  check_code:
-    runs-on: ubuntu-latest
-    container: python:3.9
-    steps:
-      - name: checkout4
-        uses: actions/checkout@v4
+      - name: Setup Python
+        uses: actions/setup-python@v5
 
       - name: run unitest
         run: |
